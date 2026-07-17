@@ -14,7 +14,7 @@ WebGIS interativo do município de Parapuã (SP), com basemaps, camadas temátic
 
 ## Camadas
 
-**Mapas base:** OpenStreetMap, Satélite (Esri), Google Satélite Híbrido, Topográfico (OpenTopoMap)
+**Mapas base:** OpenStreetMap, Satélite (Esri), Google Satélite, Topográfico (OpenTopoMap)
 
 **Temáticas:** Limite de Parapuã, Imóveis rurais, Saúde, Educação
 

@@ -21,8 +21,8 @@ const basemaps = {
     }
   ),
 
-  "Google Satélite Híbrido": L.tileLayer(
-    "https://mt{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}",
+  "Google Satélite": L.tileLayer(
+    "https://mt{s}.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
     {
       maxZoom: 20,
       subdomains: ["0", "1", "2", "3"],
