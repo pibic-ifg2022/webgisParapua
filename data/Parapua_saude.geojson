@@ -1,0 +1,110 @@
+{
+  "type": "FeatureCollection",
+  "name": "Parapua_saude",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "Nome": "Departamento de Saúde"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.79263130886667,
+          -21.78253431839543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "Nome": "Centro de Saúde III"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.79419144622755,
+          -21.783711488705002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "Nome": "ESF Dr. German Alcoba Salgado"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.799938618898764,
+          -21.77932550254488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "Nome": "ESF Dr. Jader Labegalini Cabral"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.78487062558446,
+          -21.785908482137295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "Nome": "ESF 8 de Março"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.786801462249905,
+          -21.77636417515086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "Nome": "Unidade de Atendimento\nEspecializado Florescer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.79017189232969,
+          -21.784680640699776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "Nome": "Unidade de Vigilância de Zoonoses"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.79263130886667,
+          -21.78253431839543
+        ]
+      }
+    }
+  ]
+}

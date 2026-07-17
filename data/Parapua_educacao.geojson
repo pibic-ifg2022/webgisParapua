@@ -1,0 +1,140 @@
+{
+  "type": "FeatureCollection",
+  "name": "Parapua_educacao",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "Nome": "EE de Parapuã",
+        "Modalidade": "Ensino Fundamental - Ciclo II",
+        "Natureza": "Estadual"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.79409223749295,
+          -21.778289678013355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "Nome": "EMEF Prof.a Zizi Pereira de Souza",
+        "Modalidade": "Ensino Fundamental - Ciclo I",
+        "Natureza": "Municipal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.78896538610403,
+          -21.7821961552889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "Nome": "EE Prof.a Maria Helena Basso Antunes",
+        "Modalidade": "Esino Fundamental - Ciclo II",
+        "Natureza": "Estadual"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.794527475813126,
+          -21.782277229093644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "Nome": "EMEF do Bairro Córrego Rico",
+        "Modalidade": "Ensino Fundamental - Ciclo I",
+        "Natureza": "Municipal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.81389664782078,
+          -21.757630792454087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "Nome": "EMEF da Vila Santa Helena",
+        "Modalidade": "Ensino Fundamental - Ciclo I",
+        "Natureza": "Municipal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.7862814164631,
+          -21.774643490321463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "Nome": "EMEI de Parapuã",
+        "Modalidade": "Pré-Escola",
+        "Natureza": "Municipal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.78531919841216,
+          -21.784997468594657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "Nome": "Creche Roupeiro Santa Rita de Cássia",
+        "Modalidade": "Creche",
+        "Natureza": "Municipal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.80075095708719,
+          -21.781045120613804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "Nome": "Creche Escola Pequeno Príncipe",
+        "Modalidade": "Creche",
+        "Natureza": "Municipal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.785535750811704,
+          -21.779899419741618
+        ]
+      }
+    }
+  ]
+}

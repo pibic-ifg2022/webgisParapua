@@ -1,0 +1,16 @@
+# Sistema operacional / editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+.vscode/
+.idea/
+
+# Python / virtualenv
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs locais
+*.log
