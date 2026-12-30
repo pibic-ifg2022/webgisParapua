@@ -11,7 +11,7 @@ Site público: **https://pibic-ifg2022.github.io/webgisParapua/**
 1. Abra o **GitHub Desktop**
 2. Faça login com a conta `pibic-ifg2022` (File → Options → Accounts)
 3. File → **Add local repository** → escolha esta pasta:
-   `C:\IFG\IFG_dir\Outros\Treinamento_Webgis\Cursos_proj`
+   `C:\Pessoal\Parapua_geoportal`
 4. Depois de editar arquivos:
    - escreva um resumo em **Summary**
    - clique em **Commit to main**
@@ -26,7 +26,7 @@ Site público: **https://pibic-ifg2022.github.io/webgisParapua/**
 ## Opção 3 — Terminal
 
 ```powershell
-cd C:\IFG\IFG_dir\Outros\Treinamento_Webgis\Cursos_proj
+cd C:\Pessoal\Parapua_geoportal
 git add .
 git commit -m "Descreva a alteração"
 git push origin main

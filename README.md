@@ -6,6 +6,10 @@ WebGIS interativo do município de Parapuã (SP), com basemaps, camadas temátic
 
 **URL:** https://pibic-ifg2022.github.io/webgisParapua/
 
+## Pasta local (GitHub)
+
+`C:\Pessoal\Parapua_geoportal`
+
 ## Como usar localmente
 
 1. Execute `abrir.bat`, ou
