@@ -97,10 +97,13 @@ function criarIconeEducacao() {
   const size = 24;
   return L.divIcon({
     className: "educacao-marker",
-    html: `<img class="educacao-icon" src="img/google_school_71.png" width="${size}" height="${size}" alt="">`,
+    html:
+      `<span class="educacao-icon-wrap" aria-hidden="true">` +
+      `<img class="educacao-icon" src="img/google_school_71.png" alt="">` +
+      `</span>`,
     iconSize: [size, size],
-    iconAnchor: [size / 2, size],
-    popupAnchor: [0, -size + 4],
+    iconAnchor: [size / 2, size / 2],
+    popupAnchor: [0, -size / 2],
   });
 }
 
